@@ -1,0 +1,53 @@
+.group-members {
+    gap: 15px;
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 15px;
+}
+
+.group-participant-container {
+    gap: 14px;
+    display: flex;
+    align-items: center;
+}
+
+.group-participant-container img {
+    width: 45px;
+    height: 45px;
+    object-fit: cover;
+    border: none;
+}
+
+.group-participant-container .participant-name {
+    font-size: 16.5px;
+    font-weight: 600;
+}
+
+.group-participant-container .participant-name.admin {
+    color: var(--main-color);
+}
+
+.group-participant-container .admin-tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--main-color);
+}
+
+.group-participant-container .action-btn {
+    width: 33px;
+    height: 33px;
+    margin-left: auto;
+    font-size: 22px;
+    font-weight: 800;
+    border-radius: 50px;
+    padding-bottom: 11px;
+    /* transform: rotate(90deg); */
+    color: var(--white-color);
+    background: var(--secondary-color);
+}
+
+.group-participant-container .action-btn:hover {
+    background: var(--main-color);
+}

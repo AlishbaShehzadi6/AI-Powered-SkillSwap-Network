@@ -1,0 +1,57 @@
+.certificates {
+    gap: 20px;
+    min-height: 30px;
+    position: relative;
+    height: max-content;
+    padding-bottom: 20px;
+    display: grid;
+    grid-auto-flow: column;
+    grid-template-columns: repeat(auto-fit, 200px);
+    overflow-x: scroll;
+    scrollbar-width: thin;
+    scroll-behavior: smooth;
+}
+
+.certificate-item {
+    width: 200px;
+    overflow: hidden;
+    align-self: flex-start;
+}
+
+.certificate-item .certificate-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.no-certificates {
+    width: max-content;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--secondary-color);
+}
+
+.attach-file-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;
+    height: 45px;
+    border-radius: 50px;
+    cursor: pointer;
+    background: var(--main-color);
+}
+
+@media screen and (max-width: 500px) {
+    .certificates {
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    .attach-file-btn {
+        width: 45px;
+    }
+}
